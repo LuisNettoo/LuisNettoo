@@ -3,13 +3,13 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/luis-neto-8a8416255" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:SEU-EMAIL@exemplo.com">
+  <a href="mailto:santosneto.luis@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://github.com/SEU-USUARIO-GITHUB" target="_blank">
+  <a href="https://github.com/LuisNettoo" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
@@ -51,12 +51,12 @@ Olá! Meu nome é **Luís Neto** e sou estudante de **Ciência da Computação**
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-GITHUB&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LuisNettoo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisNettoo&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=SEU-USUARIO-GITHUB&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=61DAFB&style=flat-square" alt="Visualizações do Perfil" />
+  <img src="https://komarev.com/ghpvc/?username=LuisNettoo&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=61DAFB&style=flat-square" alt="Visualizações do Perfil" />
 </div>
